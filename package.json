@@ -1,0 +1,34 @@
+{
+  "name": "sweetmanagerwebapplications",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.7.2",
+    "@primevue/themes": "^4.3.3",
+    "axios": "^1.9.0",
+    "chart.js": "^4.4.9",
+    "date-fns": "^4.1.0",
+    "i18n": "^0.15.1",
+    "jwt-decode": "^4.0.0",
+    "primeicons": "^7.0.0",
+    "primevue": "^4.3.3",
+    "socket.io-client": "^4.8.1",
+    "vue": "^3.5.13",
+    "vue-chartjs": "^5.3.2",
+    "vue-diagram-editor": "^1.2.1",
+    "vue-i18n": "^9.14.4",
+    "vue-router": "^4.5.1",
+    "vuetify": "^3.8.3",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.3",
+    "vite": "^6.3.5"
+  }
+}

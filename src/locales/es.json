@@ -1,0 +1,374 @@
+{
+  "analytics": {
+    "overview": "Reporte general",
+    "loading": "Cargando datos recuperados...",
+    "line-chart": {
+      "weekly": "Ganancias Semanales",
+      "monthly": "Ganancias Mensuales",
+      "expenses": "Ganancias",
+      "incomes": "Gastos"
+    }
+  },
+  "checkout": {
+    "title": "Pago y checkout",
+    "subtitle": "Completa el siguiente formulario.",
+    "payment-form": {
+      "card-number": "Número de tarjeta",
+      "expiry-date": "Fecha de vencimiento",
+      "cvv": "CVV",
+      "button": "PAGAR"
+    },
+    "modal": {
+      "title": "Error de validación"
+    }
+  },
+  "subscription-plan-register": {
+    "plans-header": {
+      "title": "Planes y suscripciones",
+      "subtitle": "¡Atrévete a ser innovador e impulsa tu hotel al cambio digital!"
+    },
+    "basic-card": {
+      "title": "BÁSICO",
+      "header-content": "$29.90 al mes",
+      "plan-features": {
+        "feature-text-1": "Acceso a gestión de habitaciones con tecnología IoT",
+        "feature-text-2": "Administración colaborativo de hasta dos personas"
+      },
+      "button": "Contratar"
+    },
+    "regular-card": {
+      "title": "REGULAR",
+      "header-content": "$58.99 al mes",
+      "plan-features": {
+        "feature-text-1": "Acceso a gestión de habitaciones con tecnología IoT",
+        "feature-text-2": "Administración colaborativo de hasta diez personas",
+        "feature-text-3": "Acceso a paneles interactivos de gestión empresarial"
+      },
+      "button": "Contratar"
+    },
+    "premium-card": {
+      "title": "PREMIUM",
+      "header-content": "$110.69 al mes",
+      "plan-features": {
+        "feature-text-1": "Acceso a gestión de habitaciones con tecnología IoT",
+        "feature-text-2": "Administración colaborativo ilimitado",
+        "feature-text-3": "Acceso a paneles interactivos de gestión empresarial",
+        "feature-text-4": "Soporte y mantenimiento 24/7"
+      },
+      "button": "Contratar"
+    }
+  },
+  "notifications": {
+    "form-email-item": {
+      "from": "De",
+      "to": "Para",
+      "subject": "Asunto",
+      "placeholder": "Escribe tu asunto aquí",
+      "message": "Escribe tu mensaje aquí"
+    }
+  },
+  "guest-preferences": {
+    "modal-component": {
+      "header": "Tarjeta de Habitación",
+      "body": "Solicito la cancelación de mi tarjeta de habitación anterior, necesitando una nueva."
+    },
+    "item-fields": {
+      "account-detail-item__field": "¿No puedes encontrar tu tarjeta de entrada?",
+      "account-detail-item__field-value": "Solicita la anulación de tu tarjeta anterior y obten una nueva.",
+      "account-detail-item__edit": "Solicitar"
+    }
+  },
+  "sign-in": {
+
+  },
+  "sign-up": {
+
+  },
+  "sign-up-role": {
+
+  },
+  "user-account": {
+
+  },
+  "user-profile": {
+    "info-title": "Información Personal",
+    "info-adittional": "Información Adicional",
+    "birth-date": "Fecha de nacimiento",
+    "country": "País",
+    "select-country": "Selecciona tu país",
+    "language": "Idioma favorito",
+    "loading": "Cargando información...",
+    "preferences": "Mis preferencias",
+    "preferences-description": "Al entender tus preferencias, SweetManager podrá entender tus comodidades y servicios para que los hoteles lo consideren.",
+    "hotel": "Mi hotel",
+    "hotel-description": "Modifica y edita tu hotel a tu mejor manera, SweetManager se encargará del resto!",
+    "reservations": "Historial de reservas",
+    "reservations-description": "Consulta tus reservas anteriores y futuras.",
+    "support": "Soporte y ayuda",
+    "support-description": "Tienes problemas con tu cuenta o necesitas ayuda?",
+    "contact": "Soporte de contacto",
+    "history": "Ver historial",
+    "enter": "Ingresar",
+    "edit": "Editar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "hotelconfig": "Configuración del hotel",
+    "hotelconfig-description": "Configura el servidor de tu Hotel y olvídate de la indisponibilidad, SweetManager se encargará de todo!",
+    "hotelconfig-button": "Configurar"
+
+  },
+  "inventory": {
+    "title": "Inventario",
+    "delete": "Eliminar",
+    "add": "Agregar",
+    "info": {
+      "id": "ID",
+      "name": "Nombre",
+      "price": "Precio",
+      "quantity": "Cantidad",
+      "stock": "Stock",
+      "provider": "Proveedor"
+    },
+    "deleteButton": {
+      "confirm": "¿Está seguro?",
+      "message": "Los productos seleccionados serán eliminados de tu inventario.",
+      "cancel": "Cancelar",
+      "delete": "Eliminar"
+    },
+    "addButton": {
+      "title": "Nuevo Producto",
+      "name": "Nombre del producto",
+      "price": "Precio",
+      "quantity": "Cantidad actual",
+      "cancel": "Cancelar",
+      "add": "Agregar"
+    }
+  },
+  "providers": {
+    "title": "Proveedores",
+    "add": "Agregar proveedor",
+    "delete": "Eliminar",
+    "details": "Detalles",
+    "message": "Aún no hay proveedores registrados.",
+    "addButton": {
+        "title": "Nuevo Proveedor",
+        "name": "Nombre",
+        "email": "Correo electrónico",
+        "phone": "Teléfono",
+        "cancel": "Cancelar",
+        "add": "Agregar"
+    },
+    "detailsButton": {
+      "close": "Cerrar",
+      "details": "Detalles",
+      "loading": "Cargando..."
+    },
+    "deleteButton": {
+      "confirm": "¿Está seguro?",
+      "message": "El proveedor será eliminado de tu lista de contactos.",
+      "cancel": "Cancelar",
+      "delete": "Eliminar"
+    }
+  },
+  "hotel": {
+    "hotel-card-component": {
+      "from": "Desde S/ ",
+      "per-night": "por noche"
+    }
+  },
+  "hotel-details": {
+    "hotel-details-card-component": {
+      "about": "Acerca de este lugar",
+      "from": "Desde",
+      "currency": " S/",
+      "per-night": "por noche",
+      "quote": "Cotiza tu próxima reserva"
+    }
+
+  },
+  "hotel-devices-iot": {
+
+  },
+  "hotel-register": {
+    "title": "Registra tu nuevo hotel y accede a ¡miles de beneficios!",
+    "subtitle": "Completa el siguiente formulario",
+    "registration-form": {
+      "hotel-name": "Nombre del hotel",
+      "hotel-address": "Dirección del hotel",
+      "hotel-phone": "Teléfono del hotel",
+      "hotel-email": "Correo electrónico del hotel",
+      "hotel-description": "Contraseña del hotel",
+      "button": "Continuar"
+    }
+  },
+  "hotel-setup": {
+    "title": "Detalles del Hotel",
+    "subtitle": "Completa el siguiente formulario",
+    "form-section": {
+      "title": "Cantidad de habitaciones",
+      "rooms-10-50": "10 a 50 habitaciones",
+      "rooms-51-250": "51 a 250 habitaciones",
+      "more-than-250": "Más de 250 habitaciones",
+      "hotel-type": "Tipo de hotel",
+      "room-type": "Tipo de habitación",
+      "rooms-types": {
+        "single-room": "Habitación simple",
+        "double-room": "Habitación doble",
+        "suite-room": "Suite",
+        "matrimonial-room": "Habitación matrimonial"
+      },
+      "admin-invite": "Agregar a administrador",
+      "admin-mail": "Correo electronico",
+      "back-button": "Atrás",
+      "next-button": "Continuar"
+    }
+  },
+  "hotel-setup-review": {
+
+  },
+  "main-page": {
+    "main-page-nav-component": {
+      "featured": "Destacados",
+      "lake": "Cerca del lago",
+      "pool": "Con piscina",
+      "beach": "Cerca de la playa",
+      "rural": "Hotel rural",
+      "suite": "Suite"
+    }
+  },
+  "organization": {
+    "title": "Organización Estructural",
+    "header": {
+      "addButton": "Agregar"
+    },
+    "chart": {
+      "ownerAlt": "Foto del propietario",
+      "ownerTitle": "Propietario",
+      "adminAlt": "Foto del administrador",
+      "adminTitle": "Administrador",
+      "guestTitle": "Dueño de hotel"
+    },
+    "modal": {
+      "title": "Invitar administrador",
+      "emailLabel": "Correo electrónico",
+      "emailPlaceholder": "Ingrese correo",
+      "submitButton": "Agregar",
+      "validation": {
+        "emailRequired": "Ingrese un correo válido"
+      },
+      "successMessage": "Invitación enviada a {email}"
+    }
+  },
+  "guest-reservations": {
+    "hotelName": "Royal Decameron Punta Sal",
+    "hotelAddress": "Av. Panamericana N, Punta Sal 24560",
+    "hotelLogoAlt": "Logo Decameron",
+    "hotelChain": "Hoteles Decameron Perú",
+    "hotelPhone": "(072) 596730",
+    "price": "s/ 320",
+    "perNight": "por 1 noche",
+    "includePreferences": "Incluir mis preferencias de huésped",
+    "from": "Desde",
+    "to": "Hasta",
+    "sampleDate": "14/05/25",
+    "sampleDateEnd": "24/05/25",
+    "roomType": "Tipo de habitación",
+    "roomTypes": {
+      "simple": "Habitación simple",
+      "matrimonial": "Habitación matrimonial",
+      "doble": "Habitación doble",
+      "balcon": "Habitación con balcón"
+    },
+    "description": "Este vibrante hotel todo incluido se ubica enteramente en la playa Punta Sal, a 6 km del centro del pueblo y a 89 km del Aeropuerto Tumbes.\n\nLas habitaciones sencillas cuentan con terraza o balcón, pantalla plana y acceso a internet (con cargo); algunas tienen área de visitas.\n\nLos servicios gratuitos incluyen deportes acuáticos, entretenimiento nocturno y alquiler de equipo para la playa, además de las comidas y las bebidas que se sirven en 3 restaurantes y 5 bares. Otros servicios consisten en un club nocturno animado, jardines y una playa extensa con cabañas. También hay una piscina al aire libre, un hidromasaje y un gimnasio.",
+    "amenities": [
+      {"icon": "🔵", "color": "blue", "text": "Wifi pago"},
+      {"icon": "🔵", "color": "blue", "text": "Desayuno incluido"},
+      {"icon": "🔴", "color": "red", "text": "Estacionamiento gratuito"},
+      {"icon": "➔", "color": "arrow", "text": "Piscina al aire libre"}
+    ],
+    "imageAlts": {
+      "aerial": "Vista aérea",
+      "room": "Habitación",
+      "beach": "Playa"
+    },
+    "buttons": {
+      "back": "Atrás",
+      "reserve": "Reservar"
+    },
+    "validation": {
+      "roomRequired": "Seleccione un tipo de habitación"
+    },
+    "success": {
+      "withPreferences": "Reserva creada con sus preferencias",
+      "withoutPreferences": "Reserva creada exitosamente"
+    }
+  },
+  "reservations": {
+    "title": "Reservas",
+    "newBooking": "Nueva Reserva",
+    "bookingCard": {
+      "night": "Noches",
+      "amount": "Monto total"
+    }
+  },
+  "rooms": {
+    "title": "Habitaciones",
+    "roomLabel": "Habitación",
+    "from": "Desde",
+    "to": "Hasta",
+    "available": "DISPONIBLE",
+    "notAvailable": "NO DISPONIBLE",
+    "changeState": "Cambiar estado",
+    "state" : "Estado ",
+
+
+    "headerComponent": {
+      "title": "Habitaciones",
+      "deleteButton": "Eliminar",
+      "addButton": "Agregar"
+    },
+
+    "roomCardComponent": {
+      "guestFallback": "-",
+      "dateFallback": "--/--/--"
+    },
+
+    "stateModalComponent": {
+      "header": "Cambiar estado de habitación",
+      "body": "Selecciona el nuevo estado de la habitación",
+      "available": "Disponible",
+      "notAvailable": "No disponible",
+      "cancelButton": "Cancelar",
+      "changeButton": "Cambiar",
+      "stateLabel": "Estado de habitación",
+      "updateButton": "Actualizar"
+    },
+
+    "roomModalComponent": {
+      "header": "Nueva habitación",
+      "body": "Agregar una nueva habitación al inventario del hotel",
+      "roomNameLabel": "Nombre de habitación",
+      "roomTypeLabel": "Tipo de habitación",
+      "roomNamePlaceholder": "Habitación number",
+      "roomTypePlaceholder": "Habitación doble",
+      "cancelButton": "Cancelar",
+      "addButton": "Agregar",
+      "validation": {
+        "numberRequired": "Se requiere un número de habitación",
+        "alreadyExists": "La habitación {number} ya existe"
+      }
+    }
+  },
+  "user-reservations": {
+    "title": "Reservaciones",
+    "subtitle": "Consulta todas tus reservaciones, el estado de tus reservaciones, ¡y prepárate para la aventura!",
+    "backButton": "Volver",
+    "activeStatus": "ACTIVA",
+    "inactiveStatus": "NO ACTIVA",
+    "cancelButton": "Cancelar",
+    "cancelConfirmation": "¿Estás seguro de cancelar tu reserva en {hotelName}?",
+    "cancelSuccess": "Reserva cancelada para {hotelName}",
+    "cancelledStatus": "CANCELADA"
+  }
+}
+
